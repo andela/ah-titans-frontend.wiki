@@ -1,6 +1,6 @@
 Below is a code snippet on how to write action tests using moxios library, `caveat` => it seems to work if you are only using axios.
 
-```
+```jsx
 import configureMockStore from 'redux-mock-store';
 import thunk from 'redux-thunk';
 import moxios from 'moxios';
